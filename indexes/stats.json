@@ -1,0 +1,8 @@
+{
+  "num_chunks": 27,
+  "num_docs": 15,
+  "avg_chunk_chars": 473,
+  "embed_dim": 64,
+  "vocab_size": 943,
+  "elapsed_s": 0.1
+}

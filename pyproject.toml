@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compass-rag"
+version = "0.1.0"
+description = "RAG + tool-using agents, built from first principles."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "COMPASS authors" }]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "streamlit>=1.33",
+    "rich>=13.7",
+    "tqdm>=4.66",
+    "matplotlib>=3.8",
+    "regex>=2023.12",
+]
+
+[project.scripts]
+compass = "cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["corpus*", "embed*", "retrieval*", "vectordb*", "rag*", "agent*", "scripts*", "ui*"]
+exclude = ["tests*", "benchmarks*", "indexes*", "checkpoints*"]

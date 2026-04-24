@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.build/
+build/
+dist/
+.eggs/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Environment
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# NOTE: we intentionally DO NOT ignore `indexes/` and `checkpoints/` —
+# the small demo artifacts are meant to ship with the repo so new users
+# can run `compass query` without rebuilding.
